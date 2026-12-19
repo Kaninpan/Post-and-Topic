@@ -1,4 +1,4 @@
-## โปรเจ็คนี้เป็นโปรเจค ๆ เล็ก ๆ ให้ความคล้ายเหมือน Facebook (META) ในส่วนของ Design ระบบง่าย ๆ ที่คิดอยากจะทำก็ทำครับ 🤣
+## โปรเจ็คนี้เป็นโปรเจค ๆ เล็ก ๆ ให้ความคล้ายเหมือน Facebook (META) ในส่วนของ Design ระบบง่าย ๆ ที่คิดอยากจะทำก็ทำครับ 
 
 ![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
